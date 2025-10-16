@@ -1,0 +1,45 @@
+# Entornos virtuales Python
+.venv/
+venv/
+env/
+
+# Archivos de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Datos sensibles
+.env
+*.env.local
+secrets.yml
+
+# Spark / Hadoop
+derby.log
+metastore_db/
+spark-warehouse/
+
+# Datos temporales
+data/bronze/*.csv
+!data/bronze/ejemplo.csv
+
+# Backup files
+*.bak
+*.backup
